@@ -120,6 +120,9 @@ export MLFLOW_TRACKING_URI=http://ec2-54-147-36-34.compute-1.amazonaws.com:5000/
 ---
 ## Project Demo
 
+https://github.com/Hassankhan86/YT-Sentiment-Insights-MLflow-EC2-ECR-GithubActions/raw/refs/heads/master/assets/video.mp4
+[▶ Watch Project Demo](https://github.com/user-attachments/assets/video.mp4)
+
 <video src="assets/video.mp4" controls width="100%">
 </video>
 
