@@ -123,6 +123,6 @@ export MLFLOW_TRACKING_URI=http://ec2-54-147-36-34.compute-1.amazonaws.com:5000/
 <!-- <video controls src="video.mp4" title="Title"></video> -->
 <!-- [Watch Project Demo](assets/video.mp4) -->
 
-<video src="./assets/demo.mp4" controls width="100%">
+<video src="./assets/video.mp4" controls width="100%">
 </video>
 
