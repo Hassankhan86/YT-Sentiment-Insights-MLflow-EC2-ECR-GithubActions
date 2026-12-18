@@ -121,4 +121,6 @@ export MLFLOW_TRACKING_URI=http://ec2-54-147-36-34.compute-1.amazonaws.com:5000/
 ## Project Demo
 
 <video controls src="video.mp4" title="Title"></video>
+![Project Demo](/video.mp4)
+
 
